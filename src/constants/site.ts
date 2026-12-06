@@ -45,8 +45,7 @@ export const HERO = {
 }
 
 export const ABOUT = [
-  'I work behind the scenes: sourcing suppliers, comparing quotes, tracking stock, and keeping documents audit-ready. When the details are handled, managers get time back.',
-  'My Electrical Engineering background makes me structured and careful with detail. I leave every process easier to follow than I found it.',
+  'I am someone who values precision, takes initiative, and sees every task as an opportunity to create value. My experience across administration, procurement, and business operations has shaped my ability to adapt, solve problems, manage details, and work effectively with different teams to achieve goals.',
 ]
 
 export const EXPERTISE = [
