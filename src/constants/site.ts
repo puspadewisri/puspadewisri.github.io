@@ -19,7 +19,7 @@ export const RESUME = { href: `${base}resume/putu-sri-puspadewi-resume.pdf`, lab
 export const IMAGES = {
   portrait: {
     src: `${base}images/profile/putu-sri-puspadewi-portrait.webp`,
-    alt: 'Portrait of Putu Sri Puspadewi smiling with arms crossed, wearing a black blazer and white shirt against a burgundy background',
+    alt: 'Portrait of Putu Sri Puspadewi smiling with arms crossed, wearing a black blazer and white shirt',
     width: 1448,
     height: 1086,
   },
