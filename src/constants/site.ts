@@ -4,7 +4,6 @@ export const LOCATION = 'Bali, Indonesia'
 export const SITE_TAGLINE = 'Administration · Procurement · Business Operations'
 
 export const NAV = [
-  { id: 'about', label: 'About' },
   { id: 'experience', label: 'Experience' },
   { id: 'expertise', label: 'Skills' },
   { id: 'highlights', label: 'Results' },
@@ -40,13 +39,9 @@ export const IMAGES = {
 export const HERO = {
   headline: 'Connecting People, Processes, and Operations.',
   intro:
-    'I help hotels, developers, and manufacturers keep suppliers, stock, and paperwork in order. Six roles across five industries, with accurate records and on-time follow-up.',
+    'I am someone who values precision, takes initiative, and sees every task as an opportunity to create value. My experience across administration, procurement, and business operations has shaped my ability to adapt, solve problems, manage details, and work effectively with different teams to achieve goals.',
   facts: ['Based in Bali', 'Procurement & Admin', 'Business Operations'],
 }
-
-export const ABOUT = [
-  'I am someone who values precision, takes initiative, and sees every task as an opportunity to create value. My experience across administration, procurement, and business operations has shaped my ability to adapt, solve problems, manage details, and work effectively with different teams to achieve goals.',
-]
 
 export const EXPERTISE = [
   ['Procurement', 'Quotations, purchase orders, and delivery follow-up.'],
@@ -67,6 +62,6 @@ export const HIGHLIGHTS = [
 
 // Verified contact details only. Empty values are not rendered.
 export const CONTACT = {
-  email: '',
-  linkedin: '', // full URL, e.g. https://www.linkedin.com/in/…
+  email: 'sripuspadewiputi@gmail.com',
+  linkedin: 'https://www.linkedin.com/in/putusripuspadewi/', // full URL, e.g. https://www.linkedin.com/in/…
 }
