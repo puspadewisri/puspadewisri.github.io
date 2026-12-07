@@ -62,6 +62,6 @@ export const HIGHLIGHTS = [
 
 // Verified contact details only. Empty values are not rendered.
 export const CONTACT = {
-  email: 'sripuspadewiputi@gmail.com',
+  email: 'sripuspadewiputu@gmail.com',
   linkedin: 'https://www.linkedin.com/in/putusripuspadewi/', // full URL, e.g. https://www.linkedin.com/in/…
 }
